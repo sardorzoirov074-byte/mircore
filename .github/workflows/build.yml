@@ -80,6 +80,19 @@ jobs:
         fileName: 'libv2ray.aar'
         out-file-path: V2rayNG/app/libs/
 
+    # geoip.dat / geosite.dat ilovaga qo'shiladi (geoip:ru, geoip:private, geosite:category-ru uchun).
+    # Ularsiz yo'naltirish qoidalari bo'lgan konfiglar ishga tushmaydi.
+    - name: Download geo files
+      run: |
+        A=V2rayNG/app/src/main/assets
+        BASE=https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download
+        for f in geoip.dat geosite.dat; do
+          curl -fsSL --retry 3 -o "$A/$f" "$BASE/$f"
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/$f.sha256sum" "$BASE/$f.sha256sum"
+          (cd "$A" && echo "$(cut -d' ' -f1 "$RUNNER_TEMP/$f.sha256sum")  $f" | sha256sum -c -)
+        done
+        ls -la "$A"
+
     - name: Setup Java
       uses: actions/setup-java@v6
       with:

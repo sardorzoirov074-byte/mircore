@@ -42,9 +42,9 @@ object CoreConfigManager {
                     errorMessage = "Failed to build config context"
                 )
             if (configContext.isCustom) {
-                return buildV2rayCustomConfig(configContext)
+                return McRouting.apply(buildV2rayCustomConfig(configContext))
             }
-            return toConfigResult(configContext, buildUnifiedConfig(configContext))
+            return McRouting.apply(toConfigResult(configContext, buildUnifiedConfig(configContext)))
         } catch (e: Exception) {
             LogUtil.e(AppConfig.TAG, "Failed to get V2ray config", e)
             return ConfigResult(
