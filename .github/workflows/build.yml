@@ -9,7 +9,7 @@ on:
       - '**.md'
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: apk-${{ github.ref }}
@@ -138,3 +138,29 @@ jobs:
       with:
         name: MIRCORE-arm64-v8a
         path: ${{ github.workspace }}/V2rayNG/app/build/outputs/apk/playstore/release/*arm64-v8a*.apk
+
+    # Har bir muvaffaqiyatli yig'ishdan keyin "sinov" relizini yangilaydi: doimiy yuklab olish havolasi
+    - name: Prepare test release files
+      if: github.ref == 'refs/heads/main'
+      run: |
+        mkdir -p out
+        cp V2rayNG/app/build/outputs/apk/playstore/release/*arm64-v8a*.apk out/MIRCORE-sinov.apk
+        cp V2rayNG/app/build/outputs/apk/playstore/release/*universal*.apk out/MIRCORE-sinov-universal.apk
+        ls -la out
+
+    - name: Publish test release
+      if: github.ref == 'refs/heads/main'
+      uses: softprops/action-gh-release@v2
+      with:
+        tag_name: sinov
+        name: MIRCORE sinov versiyasi
+        prerelease: true
+        make_latest: false
+        overwrite_files: true
+        body: |
+          Sinov uchun avtomatik yig'ilgan versiya (commit ${{ github.sha }}, yig'ish #${{ github.run_number }}).
+          Ko'pchilik telefonlar uchun: **MIRCORE-sinov.apk**. Eski yoki noodatiy telefon bo'lsa: MIRCORE-sinov-universal.apk.
+          Imzo: ${{ env.SIGN_KIND }} kalit.
+        files: |
+          out/MIRCORE-sinov.apk
+          out/MIRCORE-sinov-universal.apk
