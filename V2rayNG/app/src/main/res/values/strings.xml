@@ -594,4 +594,42 @@
     <string name="action_more">More</string>
     <string name="action_clear">Clear</string>
     <string name="connection_connected_tv">Connected</string>
+
+    <!-- MIRCORE -->
+    <string name="mc_tagline">Fast • Reliable • Stable</string>
+    <string name="mc_connect">Connect</string>
+    <string name="mc_connecting">Connecting…</string>
+    <string name="mc_connected">Connected</string>
+    <string name="mc_tap_to_disconnect">Tap to disconnect</string>
+    <string name="mc_tap_to_connect">Tap to connect</string>
+    <string name="mc_no_server">No server selected</string>
+    <string name="mc_change_server">Tap to change server</string>
+    <string name="mc_recommended">Recommended server</string>
+    <string name="mc_ping">Ping</string>
+    <string name="mc_traffic">Traffic</string>
+    <string name="mc_days_left">Days left</string>
+    <string name="mc_protected_title">Your internet is protected</string>
+    <string name="mc_protected_sub">YouTube without ads</string>
+    <string name="mc_unprotected_title">Protection is off</string>
+    <string name="mc_unprotected_sub">Tap the button to connect</string>
+    <string name="mc_renew">Renew</string>
+    <string name="mc_tab_home">Home</string>
+    <string name="mc_tab_servers">Servers</string>
+    <string name="mc_tab_account">Account</string>
+    <string name="mc_welcome_title">Connect in one tap</string>
+    <string name="mc_welcome_text">Get a subscription in our Telegram bot and add it here.</string>
+    <string name="mc_get_in_bot">Get it in the bot</string>
+    <string name="mc_add_clipboard">Paste link</string>
+    <string name="mc_add_qr">QR code</string>
+    <string name="mc_free_trial">1 day free</string>
+    <string name="mc_sub_active">Subscription active</string>
+    <string name="mc_sub_expired">Subscription expired</string>
+    <string name="mc_sub_until">until %s</string>
+    <string name="mc_sub_none">No subscription yet</string>
+    <string name="mc_update_sub">Update subscription</string>
+    <string name="mc_traffic_used">Used: %1$s of %2$s</string>
+    <string name="mc_unlimited">Unlimited</string>
+    <string name="mc_menu_support">Support</string>
+    <string name="mc_menu_channel">Telegram channel</string>
+    <string name="mc_days_short">%d d</string>
 </resources>

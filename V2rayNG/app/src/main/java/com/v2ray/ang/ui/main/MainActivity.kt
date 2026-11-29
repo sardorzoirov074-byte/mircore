@@ -319,7 +319,7 @@ class MainActivity : BaseMainActivity() {
 
     @Composable
     override fun MainContent(viewModel: MainViewModel, onAction: (MainAction) -> Unit, onNavigate: (MainDestination) -> Unit) {
-        MainScreen(viewModel, onAction, onNavigate)
+        MircoreRoot(viewModel, onAction, onNavigate) // MIRCORE: yangi asosiy ekran (Asosiy / Serverlar / Hisob)
     }
 
     override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {

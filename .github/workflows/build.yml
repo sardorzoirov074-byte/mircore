@@ -118,14 +118,24 @@ jobs:
         cd ${{ github.workspace }}/V2rayNG
         echo "sdk.dir=${ANDROID_HOME}" > local.properties
         chmod 755 gradlew
+        set -o pipefail
         ./gradlew licensePlaystoreReleaseReport
         ./gradlew assemblePlaystoreRelease \
           -Pandroid.injected.signing.store.file="$SIGN_FILE" \
           -Pandroid.injected.signing.store.password="$SIGN_STORE_PASS" \
           -Pandroid.injected.signing.key.alias="$SIGN_ALIAS" \
-          -Pandroid.injected.signing.key.password="$SIGN_KEY_PASS"
+          -Pandroid.injected.signing.key.password="$SIGN_KEY_PASS" 2>&1 | tee "$RUNNER_TEMP/build.log"
         echo "Imzo: $SIGN_KIND"
         ls -la app/build/outputs/apk/playstore/release/
+
+    # Xato bo'lsa - kompilyatsiya xatolarini annotatsiya qilib chiqaradi (logsiz ham ko'rinadi)
+    - name: Report build errors
+      if: failure()
+      run: |
+        if [ -f "$RUNNER_TEMP/build.log" ]; then
+          msg=$(grep -E "^e: |error:|What went wrong|FAILED|Exception" "$RUNNER_TEMP/build.log" | head -40 | sed ':a;N;$!ba;s/\n/%0A/g')
+          echo "::error title=Gradle::${msg}"
+        fi
 
     - name: Upload universal APK
       uses: actions/upload-artifact@v7

@@ -597,4 +597,42 @@
     <string name="action_more">Ещё</string>
     <string name="action_clear">Очистить</string>
     <string name="connection_connected_tv">Ulangan</string>
+
+    <!-- MIRCORE -->
+    <string name="mc_tagline">Tez • Ishonchli • Barqaror</string>
+    <string name="mc_connect">Ulanish</string>
+    <string name="mc_connecting">Ulanmoqda…</string>
+    <string name="mc_connected">Ulangan</string>
+    <string name="mc_tap_to_disconnect">O\'chirish uchun bosing</string>
+    <string name="mc_tap_to_connect">Ulanish uchun bosing</string>
+    <string name="mc_no_server">Server tanlanmagan</string>
+    <string name="mc_change_server">Serverni almashtirish</string>
+    <string name="mc_recommended">Tavsiya etilgan server</string>
+    <string name="mc_ping">Ping</string>
+    <string name="mc_traffic">Trafik</string>
+    <string name="mc_days_left">Qolgan kun</string>
+    <string name="mc_protected_title">Internetingiz himoyalangan</string>
+    <string name="mc_protected_sub">YouTube reklamasiz</string>
+    <string name="mc_unprotected_title">Himoya o\'chiq</string>
+    <string name="mc_unprotected_sub">Ulanish uchun tugmani bosing</string>
+    <string name="mc_renew">Uzaytirish</string>
+    <string name="mc_tab_home">Asosiy</string>
+    <string name="mc_tab_servers">Serverlar</string>
+    <string name="mc_tab_account">Hisob</string>
+    <string name="mc_welcome_title">Bir bosishda ulaning</string>
+    <string name="mc_welcome_text">Telegram botimizdan obuna oling va shu yerga qo\'shing.</string>
+    <string name="mc_get_in_bot">Botdan olish</string>
+    <string name="mc_add_clipboard">Havolani joylash</string>
+    <string name="mc_add_qr">QR-kod</string>
+    <string name="mc_free_trial">1 kun bepul</string>
+    <string name="mc_sub_active">Obuna faol</string>
+    <string name="mc_sub_expired">Obuna tugagan</string>
+    <string name="mc_sub_until">%s gacha</string>
+    <string name="mc_sub_none">Obuna qo\'shilmagan</string>
+    <string name="mc_update_sub">Obunani yangilash</string>
+    <string name="mc_traffic_used">Sarflandi: %1$s / %2$s</string>
+    <string name="mc_unlimited">Cheksiz</string>
+    <string name="mc_menu_support">Yordam</string>
+    <string name="mc_menu_channel">Telegram kanal</string>
+    <string name="mc_days_short">%d kun</string>
 </resources>

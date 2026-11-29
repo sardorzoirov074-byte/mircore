@@ -597,4 +597,42 @@
     <string name="action_more">Ещё</string>
     <string name="action_clear">Очистить</string>
     <string name="connection_connected_tv">Соединено</string>
+
+    <!-- MIRCORE -->
+    <string name="mc_tagline">Быстрый • Надёжный • Стабильный</string>
+    <string name="mc_connect">Подключить</string>
+    <string name="mc_connecting">Подключение…</string>
+    <string name="mc_connected">Подключено</string>
+    <string name="mc_tap_to_disconnect">Нажмите, чтобы отключить</string>
+    <string name="mc_tap_to_connect">Нажмите, чтобы подключиться</string>
+    <string name="mc_no_server">Сервер не выбран</string>
+    <string name="mc_change_server">Сменить сервер</string>
+    <string name="mc_recommended">Рекомендуемый сервер</string>
+    <string name="mc_ping">Пинг</string>
+    <string name="mc_traffic">Трафик</string>
+    <string name="mc_days_left">Осталось дней</string>
+    <string name="mc_protected_title">Ваш интернет под защитой</string>
+    <string name="mc_protected_sub">YouTube без рекламы</string>
+    <string name="mc_unprotected_title">Защита выключена</string>
+    <string name="mc_unprotected_sub">Нажмите кнопку, чтобы подключиться</string>
+    <string name="mc_renew">Продлить</string>
+    <string name="mc_tab_home">Главная</string>
+    <string name="mc_tab_servers">Серверы</string>
+    <string name="mc_tab_account">Профиль</string>
+    <string name="mc_welcome_title">Подключение в одно касание</string>
+    <string name="mc_welcome_text">Получите подписку в нашем Telegram-боте и добавьте её сюда.</string>
+    <string name="mc_get_in_bot">Получить в боте</string>
+    <string name="mc_add_clipboard">Вставить ссылку</string>
+    <string name="mc_add_qr">QR-код</string>
+    <string name="mc_free_trial">1 день бесплатно</string>
+    <string name="mc_sub_active">Подписка активна</string>
+    <string name="mc_sub_expired">Подписка закончилась</string>
+    <string name="mc_sub_until">до %s</string>
+    <string name="mc_sub_none">Подписка не добавлена</string>
+    <string name="mc_update_sub">Обновить подписку</string>
+    <string name="mc_traffic_used">Использовано: %1$s из %2$s</string>
+    <string name="mc_unlimited">Безлимит</string>
+    <string name="mc_menu_support">Поддержка</string>
+    <string name="mc_menu_channel">Telegram-канал</string>
+    <string name="mc_days_short">%d дн.</string>
 </resources>
